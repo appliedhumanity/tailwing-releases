@@ -5,6 +5,17 @@
     <link>https://updates.tailwing.co/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Tailwing 1.1.0-beta.11.2</title>
+      <description><![CDATA[<h2>Tailwing 1.1 Beta 11.2</h2>
+    <p><strong>Decisions you actually made.</strong> An idea that was only suggested in the meeting is no longer listed as a decision. It stays in the notes as a point under its topic, marked Discussed.</p>]]></description>
+      <sparkle:channel>beta</sparkle:channel>
+      <pubDate>Sun, 29 Nov 2026 00:04:12 +0000</pubDate>
+      <sparkle:version>202611282353</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-beta.11.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://updates.tailwing.co/d/2ce5ec321a070a19bb22b5927801ff3e/Tailwing-1.1.0-beta.11.2.dmg" type="application/octet-stream" sparkle:edSignature="2qzMgyCiP0Uyd8Y8yHJ1TBT9JguAvHJMd/DdinHhFA5TPygCA1arTP2o+U7mrIk4OtEvgf/QbbnOXVvdJ/spAQ==" length="84495436"/>
+    </item>
+    <item>
       <title>Tailwing 1.1.0-beta.11.1</title>
       <description><![CDATA[<h2>Tailwing 1.1 Beta 11.1</h2>
     <p><strong>First names for voices too.</strong> A voice Tailwing names from the invite now gets only the first name said in the meeting. Names it had already learned with a surname built from an email address are fixed when you update. Names you typed or confirmed stay as they are.</p>
@@ -59,25 +70,6 @@
       <sparkle:shortVersionString>1.1.0-beta.10.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://updates.tailwing.co/d/fe075ebad0cf20a2ffc15ca9fccd8c7a/Tailwing-1.1.0-beta.10.1.dmg" type="application/octet-stream" sparkle:edSignature="sd2U2+yWfYAnbbDZz2ohUU8131JlyfQW8dgjQCuD3/mo83ji8qvcYrGmp4vjBbh9wfCiI2QCkwXL8Yzu5AvTAA==" length="82620613"/>
-    </item>
-    <item>
-      <title>Tailwing 1.1.0-beta.10</title>
-      <description><![CDATA[<h2>Tailwing 1.1 Beta 10</h2>
-    <p><strong>One call, one set of notes.</strong> If Tailwing quits, closes unexpectedly or is reopened while your call is still going, it picks the same meeting up again: one transcript, and notes written once over the whole call. A call that was already split in two can be joined with Join with the Earlier Part.</p>
-    <p><strong>Notes that read like a document.</strong> Finished notes use the reading size with calmer spacing. Decisions have their own section, next steps read as a checklist with each owner's first name, and a line's time shows when you point at it. A decision appears once, without a label in front of it.</p>
-    <p><strong>Shorter, sharper notes.</strong> Bullets are about a fifth shorter. Decisions are listed once, in their own section. People are named instead of written as "Someone". Financial terms like SAFE and Carta are written correctly.</p>
-    <p><strong>Ask about this meeting.</strong> A field at the end of a finished meeting's notes asks about that meeting first, then all of them.</p>
-    <p><strong>A cleaner meeting header.</strong> Transcript, Ask, Folder, Copy and Share sit in the toolbar as real buttons, with Share the main one. A private meeting shows no Copy or Share there; Share and Save, which ask first, are in the options menu.</p>
-    <p><strong>Calmer during calls.</strong> The meeting's page no longer shows the live transcript while a call runs, unless you turn it on in Settings, Meetings. Live translation still shows it. The side panel opens wider.</p>
-    <p><strong>Steadier when your audio changes.</strong> Headphones that connect, disconnect or switch to your phone mid-call no longer freeze Tailwing. Your microphone stays where it is when only your speakers change, and the transcript notes it quietly if the microphone itself changes.</p>
-    <p><strong>Notes always finish.</strong> If writing the notes ever stalls, the meeting says so and offers Try Again. AI tools reading a meeting while its notes are being written are told how far along they are.</p>
-    <p><strong>Set up next.</strong> Set up next only suggests what you haven't connected yet.</p>]]></description>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Wed, 25 Nov 2026 16:34:33 +0000</pubDate>
-      <sparkle:version>202611251624</sparkle:version>
-      <sparkle:shortVersionString>1.1.0-beta.10</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://updates.tailwing.co/d/f87a54dee754fc7868cc5162972a3745/Tailwing-1.1.0-beta.10.dmg" type="application/octet-stream" sparkle:edSignature="jp6rymudArXb0ns5Mza8V0CH+NfG8t5PPGKN3jH/SLHQjqQDAc0KigJSvB1eZYD2WF8llXQzZiYnVz4jCcfIAQ==" length="82608593"/>
     </item>
     <item>
       <title>Tailwing 1.0.0-rc.8.2</title>
