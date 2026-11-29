@@ -5,6 +5,18 @@
     <link>https://updates.tailwing.co/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Tailwing 1.1.0-beta.12</title>
+      <description><![CDATA[<h2>Tailwing 1.1 Beta 12</h2>
+    <p><strong>Better notes in the background (experimental).</strong> On a Mac with 24 GB of memory or more, Tailwing can rewrite each new note with a larger model while your Mac is plugged in or idle. In our tests the rewritten notes had about a third fewer mistakes, most of them in next steps. It never runs during a call or a dictation, and it never touches a note you've edited or a private meeting. Turn it on from Home or in Settings. The model is a 7 GB download, and you can remove it in Settings.</p>
+    <p><strong>Ask answers more often.</strong> When your question names someone or something, Ask now also reads the lines just before the one it quotes, so it no longer refuses an answer just because the name was said a moment earlier.</p>]]></description>
+      <sparkle:channel>beta</sparkle:channel>
+      <pubDate>Sun, 29 Nov 2026 14:12:36 +0000</pubDate>
+      <sparkle:version>202611291403</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-beta.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://updates.tailwing.co/d/84257fcdc875fd6fcb94d3d0ce0767cf/Tailwing-1.1.0-beta.12.dmg" type="application/octet-stream" sparkle:edSignature="DZrFiqd0a2LzqYTviKCK3NTFLv3Inl3l1itPTwGchf9yDI27j1l4cxvGwzyoGc/mvCcDa4XRvUA5fMubRcTZAA==" length="84587382"/>
+    </item>
+    <item>
       <title>Tailwing 1.1.0-beta.11.2</title>
       <description><![CDATA[<h2>Tailwing 1.1 Beta 11.2</h2>
     <p><strong>Decisions you actually made.</strong> An idea that was only suggested in the meeting is no longer listed as a decision. It stays in the notes as a point under its topic, marked Discussed.</p>]]></description>
@@ -58,18 +70,6 @@
       <sparkle:shortVersionString>1.1.0-beta.10.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://updates.tailwing.co/d/277b9e7badf66d285020c464d28e8bab/Tailwing-1.1.0-beta.10.2.dmg" type="application/octet-stream" sparkle:edSignature="lepLgHPQvDsFyOnD6w90sOLAfn8rFHfSvkz7oC/tgGL8HSAPav60rEXlAr3NsHKFJ8fkQLKC6hEASihakAsHCw==" length="82610007"/>
-    </item>
-    <item>
-      <title>Tailwing 1.1.0-beta.10.1</title>
-      <description><![CDATA[<h2>Tailwing 1.1 Beta 10.1</h2>
-    <p>Closing a Set up next suggestion now works.</p>
-    <p>Dictation is on from the start after a new install or a reset.</p>]]></description>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Wed, 25 Nov 2026 20:51:23 +0000</pubDate>
-      <sparkle:version>202611252040</sparkle:version>
-      <sparkle:shortVersionString>1.1.0-beta.10.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://updates.tailwing.co/d/fe075ebad0cf20a2ffc15ca9fccd8c7a/Tailwing-1.1.0-beta.10.1.dmg" type="application/octet-stream" sparkle:edSignature="sd2U2+yWfYAnbbDZz2ohUU8131JlyfQW8dgjQCuD3/mo83ji8qvcYrGmp4vjBbh9wfCiI2QCkwXL8Yzu5AvTAA==" length="82620613"/>
     </item>
     <item>
       <title>Tailwing 1.0.0-rc.8.2</title>
