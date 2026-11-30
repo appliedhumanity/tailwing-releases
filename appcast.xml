@@ -5,6 +5,23 @@
     <link>https://updates.tailwing.co/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Tailwing 1.1.0-beta.13</title>
+      <description><![CDATA[<h2>Tailwing 1.1 Beta 13</h2>
+    <p><strong>Ask lists the meetings you've planned.</strong> Ask which meetings you've agreed to hold, in whatever words you like, and it lists them in date order with when each is, what it will cover and who's going, taken from the meetings where you set them up. When a later meeting moved a date or changed who's coming, Ask gives the later plan.</p>
+    <p><strong>Better notes on 16 GB Macs.</strong> Better notes in the background is now offered on Macs with 16 GB of memory. On a 16 to 23 GB Mac, Tailwing writes each note a second time with the model you already have and keeps only what both versions agree on, so there is nothing extra to download. Turn it on from Home or in Settings.</p>
+    <p><strong>Ask reads more of each meeting.</strong> A question about one meeting now reads its lines whole and in order when they fit, an hour-long meeting included, so fewer answers miss something said early on. Asking for the latest now skips a seconds-long capture, such as a test or a mic left on.</p>
+    <p><strong>The meeting card stays by its icon.</strong> Tailwing's meeting card no longer drops down the screen to make room for another app's banner that isn't showing, and a long subtitle wraps instead of making the card taller.</p>
+    <p><strong>Next steps tick again.</strong> Clicking a step's box marks it done. Before, a click could just select the row.</p>
+    <p><strong>Settings is easier to find your way around.</strong> Pro options sit together at the bottom of each pane, and writing models are grouped by what runs well on your Mac.</p>
+    <p><strong>Notes word open questions as questions.</strong> A point that was discussed but not settled no longer reads as a decision.</p>]]></description>
+      <sparkle:channel>beta</sparkle:channel>
+      <pubDate>Mon, 30 Nov 2026 21:01:28 +0000</pubDate>
+      <sparkle:version>202611302050</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-beta.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://updates.tailwing.co/d/8e62171b1c5723b1b8f72a70c644bcea/Tailwing-1.1.0-beta.13.dmg" type="application/octet-stream" sparkle:edSignature="k0/lgZHoqbORwnElmcWvg95GZFswK0tdr63lh5D9LYT1Df04Ompkh3zKy9Phj6/M3kHNLwcCCHHc9cc3QinABQ==" length="84668885"/>
+    </item>
+    <item>
       <title>Tailwing 1.1.0-beta.12</title>
       <description><![CDATA[<h2>Tailwing 1.1 Beta 12</h2>
     <p><strong>Better notes in the background (experimental).</strong> On a Mac with 24 GB of memory or more, Tailwing can rewrite each new note with a larger model while your Mac is plugged in or idle. In our tests the rewritten notes had about a third fewer mistakes, most of them in next steps. It never runs during a call or a dictation, and it never touches a note you've edited or a private meeting. Turn it on from Home or in Settings. The model is a 7 GB download, and you can remove it in Settings.</p>
@@ -58,18 +75,6 @@
       <sparkle:shortVersionString>1.1.0-beta.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://updates.tailwing.co/d/de92e1508c1f84384c37bbf43cef57dc/Tailwing-1.1.0-beta.11.dmg" type="application/octet-stream" sparkle:edSignature="Pp/VBmDaFWirY0BNWSgoaOafQ/1Jm5TqPkMLS8doPfOuxes13KYjK2evFE8xDf5kXDrHjf+s2m4BqLOavwRBCg==" length="84445945"/>
-    </item>
-    <item>
-      <title>Tailwing 1.1.0-beta.10.2</title>
-      <description><![CDATA[<h2>Tailwing 1.1 Beta 10.2</h2>
-    <p>Dictation works with AirPods in.</p>
-    <p>Dictation no longer freezes Tailwing when your microphone changes.</p>]]></description>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Thu, 26 Nov 2026 02:52:59 +0000</pubDate>
-      <sparkle:version>202611260242</sparkle:version>
-      <sparkle:shortVersionString>1.1.0-beta.10.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://updates.tailwing.co/d/277b9e7badf66d285020c464d28e8bab/Tailwing-1.1.0-beta.10.2.dmg" type="application/octet-stream" sparkle:edSignature="lepLgHPQvDsFyOnD6w90sOLAfn8rFHfSvkz7oC/tgGL8HSAPav60rEXlAr3NsHKFJ8fkQLKC6hEASihakAsHCw==" length="82610007"/>
     </item>
     <item>
       <title>Tailwing 1.0.0-rc.8.2</title>
