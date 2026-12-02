@@ -5,6 +5,30 @@
     <link>https://updates.tailwing.co/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Tailwing 1.1.0-beta.14</title>
+      <description><![CDATA[<h2>Tailwing 1.1 Beta 14</h2>
+    <p><strong>Real names in your notes.</strong> People are named from your calendar and from what was said and marked in the meeting. Tailwing never builds a name from an email address, so an address with no name behind it stays an address.</p>
+    <p><strong>Voice Keyboard has its own setup step.</strong> It gets its own step the first time you open Tailwing and its own rows in Settings, with a hand-off to System Settings and a relaunch when macOS needs one. Dictation now uses what you just copied as context, so names and terms from the page you're on come out right. The copied text is only used with a model that keeps text on this Mac.</p>
+    <p><strong>Your dictionary wins.</strong> Words you've added are used as you spelled them, and a new line no longer starts with a stray space. If your mic goes quiet while you dictate, it reopens.</p>
+    <p><strong>Better notes wait while you dictate.</strong> A better-notes pass pauses while you dictate and picks up where it stopped, so it no longer starts over.</p>
+    <p><strong>Steps read as tasks, and claims are checked.</strong> Next steps are written as things to do. A check now drops any claim that its own source contradicts, such as a decision whose stated reason says the opposite.</p>
+    <p><strong>Better checkboxes.</strong> Boxes appear only on real to-dos, and they line up with the first line of each item.</p>
+    <p><strong>Today is easier to use.</strong> The timeline is clickable and the day strip has bigger targets. Cards sit raised or inset, and Today keeps your scroll position when you change its look.</p>
+    <p><strong>Choose the model for Ask.</strong> A menu under the Ask box lets you pick your own provider, and ready-made requests are grouped by your role. Ask has Copy and Stop buttons, and a follow-up email opens in a proper sheet where you can add more addresses.</p>
+    <p><strong>Screen captures stay with the meeting.</strong> Captures taken during a meeting are kept with it, including meetings started from your calendar and meetings you hold alongside another note-taking app. A new viewer shows them as a preview or a grid and lets you copy one (it stays on this Mac) or remove one, with undo.</p>
+    <p><strong>A silent mic recovers.</strong> If a mic starts sending nothing at all, Tailwing notices and reconnects it.</p>
+    <p><strong>The Decisions tab is gone.</strong> Decisions still appear in your notes, in projects and in Ask.</p>
+    <p><strong>Invite codes travel with the download.</strong> The download's name carries your invite to the first launch, so you don't go back to the page.</p>
+    <p><strong>Setup picks up after a relaunch.</strong> If Tailwing restarts partway through setup, it resumes where you were.</p>
+    <p><strong>Smaller fixes.</strong> A first-meeting brief line, "+N more" on Home and in the menu, a connect-calendar item, undo for dictionary changes, a clearer search hint, and a note that notes take a few minutes on this Mac. This release also includes privacy and security fixes.</p>]]></description>
+      <sparkle:channel>beta</sparkle:channel>
+      <pubDate>Wed, 02 Dec 2026 01:32:38 +0000</pubDate>
+      <sparkle:version>202612020121</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-beta.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://updates.tailwing.co/d/4dbfb3c4d89e74a068122b20f9e42547/Tailwing-1.1.0-beta.14.dmg" type="application/octet-stream" sparkle:edSignature="6m57gOem4USlxa/IWCBj1KHW/ZeJgLKyfDUjPhSF1phek5KtT4a8Cvu4Odl0RI54QR8W5uR3PbDp0VBkBnJdAw==" length="85720818"/>
+    </item>
+    <item>
       <title>Tailwing 1.1.0-beta.13</title>
       <description><![CDATA[<h2>Tailwing 1.1 Beta 13</h2>
     <p><strong>Ask lists the meetings you've planned.</strong> Ask which meetings you've agreed to hold, in whatever words you like, and it lists them in date order with when each is, what it will cover and who's going, taken from the meetings where you set them up. When a later meeting moved a date or changed who's coming, Ask gives the later plan.</p>
@@ -57,24 +81,6 @@
       <sparkle:shortVersionString>1.1.0-beta.11.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://updates.tailwing.co/d/86617f6150a933094944dfb02506e717/Tailwing-1.1.0-beta.11.1.dmg" type="application/octet-stream" sparkle:edSignature="NfQnpaERVjvXolIFbZco73kj2rOP+Bq0m2t011ykeSxUB+For19r/tJ82lFWcZOiPRs4wPTAjRKI2mWE095qAA==" length="84492861"/>
-    </item>
-    <item>
-      <title>Tailwing 1.1.0-beta.11</title>
-      <description><![CDATA[<h2>Tailwing 1.1 Beta 11</h2>
-    <p><strong>Calls come first.</strong> If your notes are still being written when a call starts, Tailwing pauses them at once and carries on where it left off after the call. Join opens Zoom or Teams directly.</p>
-    <p><strong>First names.</strong> Notes use first names, and only names said in the meeting or on the invite. Tailwing no longer guesses a surname from an email address.</p>
-    <p><strong>Your own notes in place.</strong> Lines you type during a call go under the topic being discussed when you typed them, marked with a small pencil. Return starts a new point, and Tab and Shift-Tab nest it.</p>
-    <p><strong>Clearer progress.</strong> While notes are being written, the page says how far along they are and how long is left.</p>
-    <p><strong>One place to ask.</strong> Asking from the bar no longer opens a second Ask panel. Starter questions match your work, and a question about several meetings reads each of them in full.</p>
-    <p><strong>Dictation from the start.</strong> Dictation is on after setup, and setup asks for the permission it needs to type.</p>
-    <p><strong>In your language.</strong> Everything added since the last update is translated into all 24 languages.</p>
-    <p><strong>Smaller fixes.</strong> Send To no longer covers a line's time, exports show Decisions once, and the sample meeting stays out of your exports.</p>]]></description>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Sat, 28 Nov 2026 05:25:29 +0000</pubDate>
-      <sparkle:version>202611280513</sparkle:version>
-      <sparkle:shortVersionString>1.1.0-beta.11</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://updates.tailwing.co/d/de92e1508c1f84384c37bbf43cef57dc/Tailwing-1.1.0-beta.11.dmg" type="application/octet-stream" sparkle:edSignature="Pp/VBmDaFWirY0BNWSgoaOafQ/1Jm5TqPkMLS8doPfOuxes13KYjK2evFE8xDf5kXDrHjf+s2m4BqLOavwRBCg==" length="84445945"/>
     </item>
     <item>
       <title>Tailwing 1.0.0-rc.8.2</title>
