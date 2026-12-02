@@ -5,6 +5,18 @@
     <link>https://updates.tailwing.co/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Tailwing 1.1.0-beta.14.1</title>
+      <description><![CDATA[<h2>Tailwing 1.1 Beta 14.1</h2>
+    <p><strong>Next steps tick again.</strong> Clicking a step's box marks it done on Today, Home, Next Steps and a project's page in every look. Before, in Flight, a click could select the row instead.</p>
+    <p><strong>The calendars on this Mac ask properly.</strong> Using the calendars on this Mac asks macOS for access when you choose it, and Permissions shows Calendar as its own row with its own Allow button, even when a Google or Microsoft account is already connected.</p>]]></description>
+      <sparkle:channel>beta</sparkle:channel>
+      <pubDate>Wed, 02 Dec 2026 05:30:32 +0000</pubDate>
+      <sparkle:version>202612020519</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-beta.14.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://updates.tailwing.co/d/1f269a0ccaca2828149eef2c520de423/Tailwing-1.1.0-beta.14.1.dmg" type="application/octet-stream" sparkle:edSignature="Ue77cOkUYn3KlCn5eWjLgyQH85tH4FahfQH3hOExbGxGpD6qTHqRdzhZ6d1Y0ZDyPAFzgFA8gT6754MPisZnDQ==" length="85767262"/>
+    </item>
+    <item>
       <title>Tailwing 1.1.0-beta.14</title>
       <description><![CDATA[<h2>Tailwing 1.1 Beta 14</h2>
     <p><strong>Real names in your notes.</strong> People are named from your calendar and from what was said and marked in the meeting. Tailwing never builds a name from an email address, so an address with no name behind it stays an address.</p>
@@ -67,20 +79,6 @@
       <sparkle:shortVersionString>1.1.0-beta.11.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://updates.tailwing.co/d/2ce5ec321a070a19bb22b5927801ff3e/Tailwing-1.1.0-beta.11.2.dmg" type="application/octet-stream" sparkle:edSignature="2qzMgyCiP0Uyd8Y8yHJ1TBT9JguAvHJMd/DdinHhFA5TPygCA1arTP2o+U7mrIk4OtEvgf/QbbnOXVvdJ/spAQ==" length="84495436"/>
-    </item>
-    <item>
-      <title>Tailwing 1.1.0-beta.11.1</title>
-      <description><![CDATA[<h2>Tailwing 1.1 Beta 11.1</h2>
-    <p><strong>First names for voices too.</strong> A voice Tailwing names from the invite now gets only the first name said in the meeting. Names it had already learned with a surname built from an email address are fixed when you update. Names you typed or confirmed stay as they are.</p>
-    <p><strong>Next steps once.</strong> A next step said twice in a meeting appears once in the notes.</p>
-    <p><strong>Disk space.</strong> Tailwing clears the temporary files speech models leave behind, which on some Macs had grown to many gigabytes.</p>
-    <p><strong>Shorter Settings.</strong> Each option says what it does and what changes, and nothing more.</p>]]></description>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Sat, 28 Nov 2026 18:38:04 +0000</pubDate>
-      <sparkle:version>202611281827</sparkle:version>
-      <sparkle:shortVersionString>1.1.0-beta.11.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://updates.tailwing.co/d/86617f6150a933094944dfb02506e717/Tailwing-1.1.0-beta.11.1.dmg" type="application/octet-stream" sparkle:edSignature="NfQnpaERVjvXolIFbZco73kj2rOP+Bq0m2t011ykeSxUB+For19r/tJ82lFWcZOiPRs4wPTAjRKI2mWE095qAA==" length="84492861"/>
     </item>
     <item>
       <title>Tailwing 1.0.0-rc.8.2</title>
