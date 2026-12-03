@@ -5,6 +5,19 @@
     <link>https://updates.tailwing.co/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Tailwing 1.1.0-beta.15.0.1</title>
+      <description><![CDATA[<h2>Tailwing 1.1 Beta 15.0.1</h2>
+    <p><strong>Important update.</strong> Please install this one.</p>
+    <p><strong>Notes are written again.</strong> Beta 15 couldn't start the note-writing model on most Macs; this fixes it. Notes that failed can be written again with Try Again.</p>]]></description>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
+      <pubDate>Thu, 03 Dec 2026 19:17:39 +0000</pubDate>
+      <sparkle:version>202612031905</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-beta.15.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://updates.tailwing.co/d/32230e2b6e451887acefdc58611ba9c0/Tailwing-1.1.0-beta.15.0.1.dmg" type="application/octet-stream" sparkle:edSignature="uKAsN2tb6bZ7gVSHtNEfLkLBeu51E0pubTxV+z7wYZ8Z6HIjTZOEpfeqS4yryrF5sS79Hs0WdC+1GzcwhAV+Dg==" length="87414606"/>
+    </item>
+    <item>
       <title>Tailwing 1.1.0-beta.15</title>
       <description><![CDATA[<h2>Tailwing 1.1 Beta 15</h2>
     <p><strong>More accurate notes.</strong> Notes make fewer mistakes and make up less. Small talk and remarks about people are left out, names keep their capitals, the same task said twice becomes one step, and estimates or work already done no longer show up as next steps. Your calendar invite and the open steps from the last meeting in a series now help with names and topics, and they are never reported as something that was said.</p>
@@ -77,18 +90,6 @@
       <sparkle:shortVersionString>1.1.0-beta.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://updates.tailwing.co/d/8e62171b1c5723b1b8f72a70c644bcea/Tailwing-1.1.0-beta.13.dmg" type="application/octet-stream" sparkle:edSignature="k0/lgZHoqbORwnElmcWvg95GZFswK0tdr63lh5D9LYT1Df04Ompkh3zKy9Phj6/M3kHNLwcCCHHc9cc3QinABQ==" length="84668885"/>
-    </item>
-    <item>
-      <title>Tailwing 1.1.0-beta.12</title>
-      <description><![CDATA[<h2>Tailwing 1.1 Beta 12</h2>
-    <p><strong>Better notes in the background (experimental).</strong> On a Mac with 24 GB of memory or more, Tailwing can rewrite each new note with a larger model while your Mac is plugged in or idle. In our tests the rewritten notes had about a third fewer mistakes, most of them in next steps. It never runs during a call or a dictation, and it never touches a note you've edited or a private meeting. Turn it on from Home or in Settings. The model is a 7 GB download, and you can remove it in Settings.</p>
-    <p><strong>Ask answers more often.</strong> When your question names someone or something, Ask now also reads the lines just before the one it quotes, so it no longer refuses an answer just because the name was said a moment earlier.</p>]]></description>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Sun, 29 Nov 2026 14:12:36 +0000</pubDate>
-      <sparkle:version>202611291403</sparkle:version>
-      <sparkle:shortVersionString>1.1.0-beta.12</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://updates.tailwing.co/d/84257fcdc875fd6fcb94d3d0ce0767cf/Tailwing-1.1.0-beta.12.dmg" type="application/octet-stream" sparkle:edSignature="DZrFiqd0a2LzqYTviKCK3NTFLv3Inl3l1itPTwGchf9yDI27j1l4cxvGwzyoGc/mvCcDa4XRvUA5fMubRcTZAA==" length="84587382"/>
     </item>
     <item>
       <title>Tailwing 1.0.0-rc.8.2</title>
