@@ -5,6 +5,27 @@
     <link>https://updates.tailwing.co/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Tailwing 1.1.0-beta.15</title>
+      <description><![CDATA[<h2>Tailwing 1.1 Beta 15</h2>
+    <p><strong>More accurate notes.</strong> Notes make fewer mistakes and make up less. Small talk and remarks about people are left out, names keep their capitals, the same task said twice becomes one step, and estimates or work already done no longer show up as next steps. Your calendar invite and the open steps from the last meeting in a series now help with names and topics, and they are never reported as something that was said.</p>
+    <p><strong>Notes are written faster, and during the call.</strong> A smaller helper model now drafts ahead of the main one, so notes take less time. Notes for the meeting you're in are drafted while it runs again, so there is less to do when it ends. On Macs with 24 GB or more, notes for other meetings keep going during a call at a lower priority; on smaller Macs they wait, and the meeting says "Paused while you're on a call."</p>
+    <p><strong>Progress you can trust.</strong> The bar moves steadily through the transcript and through each part of the notes, so a long meeting no longer seems stuck.</p>
+    <p><strong>Notes pick up where they stopped.</strong> If Tailwing quits, crashes, or your Mac sleeps partway through, it carries on from the last finished part. A meeting that keeps failing is set aside with Try Again, so it never holds up your other notes. After each update, Tailwing finishes any notes that never finished, one at a time. A full disk now stops with Try Again, and your transcript is kept.</p>
+    <p><strong>Ask reads your documents.</strong> Choose a folder in Settings, and Ask can answer from your Markdown, text, PDF and Word files as well as your meetings, with the file named in each answer. A cloud model only sees them after you agree.</p>
+    <p><strong>A new notebook.</strong> Notes show the time each point was made in the margin and where the note is kept. Ask's answers carry footnoted quotes.</p>
+    <p><strong>Settings, reorganized.</strong> Settings has new Calendars, Your Notes on This Mac and Apps &amp; Assistants panes, clearer switches, and a Settings button in the main window.</p>
+    <p><strong>A clearer Today.</strong> Meeting titles stand out, finished meetings are listed under Earlier Today and open their notes, and every menu uses the same pull-down.</p>
+    <p><strong>Screen captures in more calls.</strong> Screen captures now work in Microsoft Teams and Slack huddles as well as Zoom and Google Meet. Tailwing only reads a window it is sure is the call. After your first call with Pro, you're offered screen captures once.</p>
+    <p><strong>Follow-ups.</strong> When the notes say you'll meet again, the follow-up email ends with your booking link, which you set in Settings.</p>
+    <p><strong>Smaller fixes.</strong> Banners stay short and wide next to other apps' banners, all eight looks match the new layout, Google Calendar is checked less often, and diagnostics say how busy your Mac was. This release also includes privacy and security fixes.</p>]]></description>
+      <sparkle:channel>beta</sparkle:channel>
+      <pubDate>Thu, 03 Dec 2026 15:21:52 +0000</pubDate>
+      <sparkle:version>202612031509</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-beta.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://updates.tailwing.co/d/f2e38caa43bd0e3c94b0d01755abbd6d/Tailwing-1.1.0-beta.15.dmg" type="application/octet-stream" sparkle:edSignature="9B1YjGgSwIZLkacSwjyZZuiRJ4Em7P22X1ERD02eHN1X2u35gDjP/GQIicTnapLeCK8lxKcAofqNfiPl9rwMBw==" length="87425090"/>
+    </item>
+    <item>
       <title>Tailwing 1.1.0-beta.14.1</title>
       <description><![CDATA[<h2>Tailwing 1.1 Beta 14.1</h2>
     <p><strong>Next steps tick again.</strong> Clicking a step's box marks it done on Today, Home, Next Steps and a project's page in every look. Before, in Flight, a click could select the row instead.</p>
@@ -68,17 +89,6 @@
       <sparkle:shortVersionString>1.1.0-beta.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://updates.tailwing.co/d/84257fcdc875fd6fcb94d3d0ce0767cf/Tailwing-1.1.0-beta.12.dmg" type="application/octet-stream" sparkle:edSignature="DZrFiqd0a2LzqYTviKCK3NTFLv3Inl3l1itPTwGchf9yDI27j1l4cxvGwzyoGc/mvCcDa4XRvUA5fMubRcTZAA==" length="84587382"/>
-    </item>
-    <item>
-      <title>Tailwing 1.1.0-beta.11.2</title>
-      <description><![CDATA[<h2>Tailwing 1.1 Beta 11.2</h2>
-    <p><strong>Decisions you actually made.</strong> An idea that was only suggested in the meeting is no longer listed as a decision. It stays in the notes as a point under its topic, marked Discussed.</p>]]></description>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Sun, 29 Nov 2026 00:04:12 +0000</pubDate>
-      <sparkle:version>202611282353</sparkle:version>
-      <sparkle:shortVersionString>1.1.0-beta.11.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://updates.tailwing.co/d/2ce5ec321a070a19bb22b5927801ff3e/Tailwing-1.1.0-beta.11.2.dmg" type="application/octet-stream" sparkle:edSignature="2qzMgyCiP0Uyd8Y8yHJ1TBT9JguAvHJMd/DdinHhFA5TPygCA1arTP2o+U7mrIk4OtEvgf/QbbnOXVvdJ/spAQ==" length="84495436"/>
     </item>
     <item>
       <title>Tailwing 1.0.0-rc.8.2</title>
