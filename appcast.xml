@@ -5,6 +5,23 @@
     <link>https://updates.tailwing.co/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Tailwing 1.1.0-beta.15.1</title>
+      <description><![CDATA[<h2>Tailwing 1.1 Beta 15.1</h2>
+    <p><strong>Dictation keeps listening while you hold the key.</strong> It no longer stops early when another app types or pastes, and the microphone opens the moment you press, even while notes are being written.</p>
+    <p><strong>No more pauses while notes are written.</strong> Tailwing stays responsive during long write-ups, and the progress bar keeps moving while the model reads.</p>
+    <p><strong>Steadier calendar.</strong> Tailwing no longer asks you to sign in to your calendar again after a brief connection problem.</p>
+    <p><strong>Better speaker labels.</strong> Far fewer words are credited to the wrong person.</p>
+    <p><strong>Simpler Settings.</strong> Duplicate switches are gone, the wording is plainer in every language, Voice Keyboard has fewer rows, and a setting that another one overrides now says why.</p>
+    <p><strong>Audio stays off iCloud when you don't keep it.</strong> With Keep audio set to Off, meeting audio is no longer synced.</p>
+    <p><strong>Smaller fixes.</strong> Next steps no longer flicker under the pointer, clearer messages if the notes model can't start or your disk is full, and important updates show across the full window.</p>]]></description>
+      <sparkle:channel>beta</sparkle:channel>
+      <pubDate>Fri, 04 Dec 2026 20:33:33 +0000</pubDate>
+      <sparkle:version>202612042019</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-beta.15.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://updates.tailwing.co/d/7455f0f5e395c9e0b6bd7c9e69555d4a/Tailwing-1.1.0-beta.15.1.dmg" type="application/octet-stream" sparkle:edSignature="MM6dY1Y1Wbfcmu/7fLieNhhUOHQwAG80DVX1r1jJ9tkPWfqsfSufo3aOIdqkruROsrUJxO3YKpRRiuDLGb3RDw==" length="87802866"/>
+    </item>
+    <item>
       <title>Tailwing 1.1.0-beta.15.0.1</title>
       <description><![CDATA[<h2>Tailwing 1.1 Beta 15.0.1</h2>
     <p><strong>Important update.</strong> Please install this one.</p>
@@ -73,23 +90,6 @@
       <sparkle:shortVersionString>1.1.0-beta.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://updates.tailwing.co/d/4dbfb3c4d89e74a068122b20f9e42547/Tailwing-1.1.0-beta.14.dmg" type="application/octet-stream" sparkle:edSignature="6m57gOem4USlxa/IWCBj1KHW/ZeJgLKyfDUjPhSF1phek5KtT4a8Cvu4Odl0RI54QR8W5uR3PbDp0VBkBnJdAw==" length="85720818"/>
-    </item>
-    <item>
-      <title>Tailwing 1.1.0-beta.13</title>
-      <description><![CDATA[<h2>Tailwing 1.1 Beta 13</h2>
-    <p><strong>Ask lists the meetings you've planned.</strong> Ask which meetings you've agreed to hold, in whatever words you like, and it lists them in date order with when each is, what it will cover and who's going, taken from the meetings where you set them up. When a later meeting moved a date or changed who's coming, Ask gives the later plan.</p>
-    <p><strong>Better notes on 16 GB Macs.</strong> Better notes in the background is now offered on Macs with 16 GB of memory. On a 16 to 23 GB Mac, Tailwing writes each note a second time with the model you already have and keeps only what both versions agree on, so there is nothing extra to download. Turn it on from Home or in Settings.</p>
-    <p><strong>Ask reads more of each meeting.</strong> A question about one meeting now reads its lines whole and in order when they fit, an hour-long meeting included, so fewer answers miss something said early on. Asking for the latest now skips a seconds-long capture, such as a test or a mic left on.</p>
-    <p><strong>The meeting card stays by its icon.</strong> Tailwing's meeting card no longer drops down the screen to make room for another app's banner that isn't showing, and a long subtitle wraps instead of making the card taller.</p>
-    <p><strong>Next steps tick again.</strong> Clicking a step's box marks it done. Before, a click could just select the row.</p>
-    <p><strong>Settings is easier to find your way around.</strong> Pro options sit together at the bottom of each pane, and writing models are grouped by what runs well on your Mac.</p>
-    <p><strong>Notes word open questions as questions.</strong> A point that was discussed but not settled no longer reads as a decision.</p>]]></description>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Mon, 30 Nov 2026 21:01:28 +0000</pubDate>
-      <sparkle:version>202611302050</sparkle:version>
-      <sparkle:shortVersionString>1.1.0-beta.13</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://updates.tailwing.co/d/8e62171b1c5723b1b8f72a70c644bcea/Tailwing-1.1.0-beta.13.dmg" type="application/octet-stream" sparkle:edSignature="k0/lgZHoqbORwnElmcWvg95GZFswK0tdr63lh5D9LYT1Df04Ompkh3zKy9Phj6/M3kHNLwcCCHHc9cc3QinABQ==" length="84668885"/>
     </item>
     <item>
       <title>Tailwing 1.0.0-rc.8.2</title>
