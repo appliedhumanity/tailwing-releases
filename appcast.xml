@@ -5,6 +5,23 @@
     <link>https://updates.tailwing.co/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Tailwing 1.1.0-beta.16</title>
+      <description><![CDATA[<h2>Tailwing 1.1 Beta 16</h2>
+    <p><strong>A redesigned Flight.</strong> Notes sit in one centred column with the time of each point in the margin, your own lines are marked with You, Ask is a single line under your notes, and the Settings sidebar is in labelled groups.</p>
+    <p><strong>Reworked looks.</strong> Terminal, Folio and Broadside, and the Pro looks Native, Classic, Synthwave and Blueprint, are redrawn on the new layout. Night and Instrument are retired: if you used one, Tailwing moves you to Flight and says so once in Settings, Look.</p>
+    <p><strong>A better Ask.</strong> Your chats are in one history, with a meeting's chats kept under that meeting. Ask has its own page with New Chat, answers cite the meetings they come from with a click-through pill, and you can name a voice from the notes with Who?.</p>
+    <p><strong>Better notes (Experimental).</strong> On Macs with 32 GB or more, you can turn on a larger model that writes fuller notes. It's a 35 GB download and slows the Mac while it writes.</p>
+    <p><strong>Tidier Settings.</strong> Apps that start a prompt and apps to leave out are in one list, rarely used settings are folded away, and a setting another one overrides reads Off and says why.</p>
+    <p><strong>Feedback from the sidebar.</strong> Report a problem or share an idea from the new Feedback entry, with diagnostics included only if you want them.</p>
+    <p><strong>iCloud tidied.</strong> Meeting audio that stayed in iCloud after Keep audio removed it from your Mac is cleaned up once.</p>]]></description>
+      <sparkle:channel>beta</sparkle:channel>
+      <pubDate>Sat, 05 Dec 2026 10:48:07 +0000</pubDate>
+      <sparkle:version>202612051035</sparkle:version>
+      <sparkle:shortVersionString>1.1.0-beta.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://updates.tailwing.co/d/da29ccbee1b3c9fbc808ee9b9c88a1ae/Tailwing-1.1.0-beta.16.dmg" type="application/octet-stream" sparkle:edSignature="CxD1yZKmt/uod25N72FYZdVXotiHUEiMOP2r8OvtdIUaDn201REAtw/BCKAFsPO7ky5/Ldd0D0cYErxDFbhyCw==" length="102952143"/>
+    </item>
+    <item>
       <title>Tailwing 1.1.0-beta.15.1</title>
       <description><![CDATA[<h2>Tailwing 1.1 Beta 15.1</h2>
     <p><strong>Dictation keeps listening while you hold the key.</strong> It no longer stops early when another app types or pastes, and the microphone opens the moment you press, even while notes are being written.</p>
@@ -66,30 +83,6 @@
       <sparkle:shortVersionString>1.1.0-beta.14.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://updates.tailwing.co/d/1f269a0ccaca2828149eef2c520de423/Tailwing-1.1.0-beta.14.1.dmg" type="application/octet-stream" sparkle:edSignature="Ue77cOkUYn3KlCn5eWjLgyQH85tH4FahfQH3hOExbGxGpD6qTHqRdzhZ6d1Y0ZDyPAFzgFA8gT6754MPisZnDQ==" length="85767262"/>
-    </item>
-    <item>
-      <title>Tailwing 1.1.0-beta.14</title>
-      <description><![CDATA[<h2>Tailwing 1.1 Beta 14</h2>
-    <p><strong>Real names in your notes.</strong> People are named from your calendar and from what was said and marked in the meeting. Tailwing never builds a name from an email address, so an address with no name behind it stays an address.</p>
-    <p><strong>Voice Keyboard has its own setup step.</strong> It gets its own step the first time you open Tailwing and its own rows in Settings, with a hand-off to System Settings and a relaunch when macOS needs one. Dictation now uses what you just copied as context, so names and terms from the page you're on come out right. The copied text is only used with a model that keeps text on this Mac.</p>
-    <p><strong>Your dictionary wins.</strong> Words you've added are used as you spelled them, and a new line no longer starts with a stray space. If your mic goes quiet while you dictate, it reopens.</p>
-    <p><strong>Better notes wait while you dictate.</strong> A better-notes pass pauses while you dictate and picks up where it stopped, so it no longer starts over.</p>
-    <p><strong>Steps read as tasks, and claims are checked.</strong> Next steps are written as things to do. A check now drops any claim that its own source contradicts, such as a decision whose stated reason says the opposite.</p>
-    <p><strong>Better checkboxes.</strong> Boxes appear only on real to-dos, and they line up with the first line of each item.</p>
-    <p><strong>Today is easier to use.</strong> The timeline is clickable and the day strip has bigger targets. Cards sit raised or inset, and Today keeps your scroll position when you change its look.</p>
-    <p><strong>Choose the model for Ask.</strong> A menu under the Ask box lets you pick your own provider, and ready-made requests are grouped by your role. Ask has Copy and Stop buttons, and a follow-up email opens in a proper sheet where you can add more addresses.</p>
-    <p><strong>Screen captures stay with the meeting.</strong> Captures taken during a meeting are kept with it, including meetings started from your calendar and meetings you hold alongside another note-taking app. A new viewer shows them as a preview or a grid and lets you copy one (it stays on this Mac) or remove one, with undo.</p>
-    <p><strong>A silent mic recovers.</strong> If a mic starts sending nothing at all, Tailwing notices and reconnects it.</p>
-    <p><strong>The Decisions tab is gone.</strong> Decisions still appear in your notes, in projects and in Ask.</p>
-    <p><strong>Invite codes travel with the download.</strong> The download's name carries your invite to the first launch, so you don't go back to the page.</p>
-    <p><strong>Setup picks up after a relaunch.</strong> If Tailwing restarts partway through setup, it resumes where you were.</p>
-    <p><strong>Smaller fixes.</strong> A first-meeting brief line, "+N more" on Home and in the menu, a connect-calendar item, undo for dictionary changes, a clearer search hint, and a note that notes take a few minutes on this Mac. This release also includes privacy and security fixes.</p>]]></description>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Wed, 02 Dec 2026 01:32:38 +0000</pubDate>
-      <sparkle:version>202612020121</sparkle:version>
-      <sparkle:shortVersionString>1.1.0-beta.14</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://updates.tailwing.co/d/4dbfb3c4d89e74a068122b20f9e42547/Tailwing-1.1.0-beta.14.dmg" type="application/octet-stream" sparkle:edSignature="6m57gOem4USlxa/IWCBj1KHW/ZeJgLKyfDUjPhSF1phek5KtT4a8Cvu4Odl0RI54QR8W5uR3PbDp0VBkBnJdAw==" length="85720818"/>
     </item>
     <item>
       <title>Tailwing 1.0.0-rc.8.2</title>
